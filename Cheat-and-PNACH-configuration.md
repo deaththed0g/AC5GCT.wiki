@@ -34,7 +34,7 @@ If you followed the steps correctly you should be seeing my codes there.
 
 pics of code
 
-### Enabling and disabling cheats
+## Enabling and disabling cheats
 
 Click on the **ENABLE CHEATS** checkbox if the cheats on the list appear "greyed out"/disabled. Under the **NAME** column you'll see a checkbox next to the cheat. Clicking on it will make a tick appear meaning the cheat is enabled.
 
@@ -78,8 +78,6 @@ Will apply some modifications to the game's particle emitter system. These are:
 ### Disable screen blur effect
 
 Disables the screen blur effect used in some stages and pre-rendered cutscenes. **Heavily recommended to enable if taking screenshots at very high resolutions!.**
-
-------------------------pics
 
 ### Increase display range of the IFF/target box
 
