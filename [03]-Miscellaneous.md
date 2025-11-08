@@ -1,5 +1,3 @@
-# [MISCELLANEOUS]
-
 ## Free movement mode
 
 ### Activation
