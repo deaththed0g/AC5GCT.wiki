@@ -49,19 +49,19 @@ On activation, the script will create the following entries on CE's GUI under th
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 5| Camera pitch up
-|NUM 2| Camera pitch down
-|NUM 1| Camera yaw left
-|NUM 3| Camera yaw right
-|NUM 4| Camera roll left
-|NUM 6| Camera roll right
+|NUMPAD 5| Camera pitch up
+|NUMPAD 2| Camera pitch down
+|NUMPAD 1| Camera yaw left
+|NUMPAD 3| Camera yaw right
+|NUMPAD 4| Camera roll left
+|NUMPAD 6| Camera roll right
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 7| Reset camera position
-|NUM 9| Reset camera axis
-|NUM +| Increase camera movement speed
-|NUM -| Decrease camera movement speed
+|NUMPAD 7| Reset camera position
+|NUMPAD 9| Reset camera axis
+|NUMPAD +| Increase camera movement speed
+|NUMPAD -| Decrease camera movement speed
 |SPACEBAR| Reset camera position, axis and object placement
 
 [*] The directional movement keys will not follow the orientation of the camera.
@@ -148,20 +148,20 @@ On activation, the script will create the following entries on CE's GUI under th
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 5| Camera pitch up
-|NUM 2| Camera pitch down
-|NUM 1| Camera yaw left
-|NUM 3| Camera yaw right
-|NUM 4| Camera roll left
-|NUM 6| Camera roll right
+|NUMPAD 5| Camera pitch up
+|NUMPAD 2| Camera pitch down
+|NUMPAD 1| Camera yaw left
+|NUMPAD 3| Camera yaw right
+|NUMPAD 4| Camera roll left
+|NUMPAD 6| Camera roll right
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 7| Reset camera position
-|NUM 8| Reset camera axis
-|NUM 9| Reset object placement
-|NUM +| Increase camera movement speed
-|NUM -| Decrease camera movement speed
+|NUMPAD 7| Reset camera position
+|NUMPAD 8| Reset camera axis
+|NUMPAD 9| Reset object placement
+|NUMPAD +| Increase camera movement speed
+|NUMPAD -| Decrease camera movement speed
 |SPACEBAR| Reset camera position and axis.
 
 ### Current camera coordinates
@@ -202,20 +202,20 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 5| Camera pitch up
-|NUM 2| Camera pitch down
-|NUM 1| Camera yaw left
-|NUM 3| Camera yaw right
-|NUM 4| Camera roll left
-|NUM 6| Camera roll right
+|NUMPAD 5| Camera pitch up
+|NUMPAD 2| Camera pitch down
+|NUMPAD 1| Camera yaw left
+|NUMPAD 3| Camera yaw right
+|NUMPAD 4| Camera roll left
+|NUMPAD 6| Camera roll right
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM 7| Reset camera position
-|NUM 8| Reset camera axis
-|NUM 9| Reset object placement
-|NUM +| Increase camera movement speed
-|NUM -| Decrease camera movement speed
+|NUMPAD 7| Reset camera position
+|NUMPAD 8| Reset camera axis
+|NUMPAD 9| Reset object placement
+|NUMPAD +| Increase camera movement speed
+|NUMPAD -| Decrease camera movement speed
 |SPACEBAR| Reset camera position and axis
 |NUMBER KEY 1| Switch focus on previous entity [4]
 |NUMBER KEY 2| Switch focus on next entity [4]
@@ -250,9 +250,9 @@ While in a sortie/mission, click on the **Adjust third-person camera distance** 
 
 |**KEY**|**ACTION**
 |-|---------------
-|NUM +| Increase camera distance
-|NUM -| Reduce camera distance
-|NUM 0| Reset camera position
+|NUMPAD +| Increase camera distance
+|NUMPAD -| Reduce camera distance
+|NUMPAD 0| Reset camera position
 
 ### Notes
 
