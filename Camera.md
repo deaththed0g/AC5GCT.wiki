@@ -36,7 +36,7 @@ On activation, the script will create the following entries on CE's GUI under th
 
 ### How to use
 
-- **Controls**
+**Controls**
 
 |**KEY**|**ACTION [*]**
 |-|---------------
