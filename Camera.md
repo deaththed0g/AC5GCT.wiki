@@ -174,7 +174,7 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 ### How to use
 
-- **Controls**
+**Controls**
 
 |**KEY**|**ACTION [1]**
 |-|---------------
