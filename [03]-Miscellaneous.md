@@ -211,7 +211,7 @@ Once you have done your changes, restart the mission so they can take effect.
 
 - If you are trying to do some funny stuff like making the A-10 fire four TLS at the same time because it has four hardpoints for its SpWs then unfortunately you won't be able to so due to the way the SpWs and the action of firing them are programmed.
 
-- [*] ** The wingman won't use those SpWs if set to.** They'll just launch standard missiles instead. The reason for this is still unknown.
+- [*] **The wingman won't use those SpWs if set to.** They'll just launch standard missiles instead. The reason for this is still unknown.
 
 - Changing the SpW of your aircraft will cause its model to become a red square(?) to appear in its place when firing/launching.
 
