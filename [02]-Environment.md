@@ -34,7 +34,12 @@ When activated, the script will apply the following modifications to the current
 
 ---
 
-_Some comparison pictures, left is the game using the default stage environment parameters and right is the game with the extended modifications applied._
+_Some comparison pictures, top image is the game using the default stage environment parameters and bottom one is the game with the extended modifications applied and cheats enabled._
+
+![ac5_04_environment_01](https://github.com/user-attachments/assets/3e2fcfc2-b5e2-4316-9b0b-c926431ff8ad)
+![ac5_04_environment_02](https://github.com/user-attachments/assets/9c7d2888-87b2-4b57-ab80-59dcc78e475e)
+![ac5_04_environment_03](https://github.com/user-attachments/assets/b9158728-bd26-43c7-91d6-78f4e24582e4)
+![ac5_04_environment_04](https://github.com/user-attachments/assets/34949af2-43a1-4e35-91b0-0023c5a560f6)
 
 ****
 
