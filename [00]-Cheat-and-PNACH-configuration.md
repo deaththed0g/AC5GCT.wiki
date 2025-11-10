@@ -8,6 +8,8 @@ Besides this needed cheat, the PNACH file includes other cheats that will modify
 
 By default PCSX2 has the cheats option disabled. To enable it back, go to the emulator menu's bar, click on **SETTINGS** then **EMULATION**. Look for the **SYSTEM SETTINGS** field then click on the **ENABLE CHEATS** checkbox.
 
+![ac5_02_pnach_02](https://github.com/user-attachments/assets/84401b57-eabe-4bff-ac04-c94482a86339)
+
 ## Adding cheats to Ace Combat 5: The Unsung War
 
 PCSX2 will read PNACH files from its **cheats** folder. Unless you have configured PCSX2 to read PNACH files from a custom path this folder can be usually found in the following paths:
@@ -32,7 +34,7 @@ Run the emulator then right-click on **Ace Combat 5: The Unsung War**'s icon/ent
 
 If you followed the steps correctly you should be seeing my codes there.
 
-pics of code
+![ac5_02_pnach_03](https://github.com/user-attachments/assets/039ea52d-3629-4c8c-85f3-5b034a923aed)
 
 ## Enabling and disabling cheats
 
@@ -75,6 +77,23 @@ Will apply some modifications to the game's particle emitter system. These are:
 - The removal of the distortion effect that appears when the Scin/Hrimfaxi's burst missile detonates.
 - The movement of the clouds in a stage will be completely stopped.
 
+It's recommended to use this cheat when using the **Extended modifications** script and when using internal resolutions higher than the base one.
+
+----
+![ac5_02_pnach_04](https://github.com/user-attachments/assets/a30988d1-f6ad-4ce7-838a-27bdfbbba73e)
+
+_If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. They will also become slightly more visible._
+
+![ac5_02_pnach_05](https://github.com/user-attachments/assets/dcb9eba9-899e-41d6-8380-01b3f61f3898)
+
+_The origin point of the fire trail particle emitter will be changed giving the aircraft the effect of being engulfed in flames after getting shoot down._
+
+![ac5_02_pnach_06](https://github.com/user-attachments/assets/dec41e75-2cf6-41ad-9043-b9ddf6c555f0)
+
+_The flashbang-like effect created when the burst missile detonates will also create a halo that causes anything around it to get distorted. This doesn't look very good when the internal resolution is increased so the cheat will remove it._
+
+----
+
 ### Disable screen blur effect
 
 Disables the screen blur effect used in some stages and pre-rendered cutscenes. **Heavily recommended to enable if taking screenshots at very high resolutions!.**
@@ -87,7 +106,11 @@ I recommend to use it along the **EXTENDED MODIFICATIONS** script.
 
 Not recommended activating it since it cause a lot of visual clutter when there are many targets close to each other.
 
-------------------------pics
+----
+
+![ac5_02_pnach_08](https://github.com/user-attachments/assets/653e999d-f75b-4b41-9db7-b7b4266eb0c4)
+
+----
 
 ### Wingman engagement modifier
 
