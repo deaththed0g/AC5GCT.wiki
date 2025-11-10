@@ -79,7 +79,6 @@ Will apply some modifications to the game's particle emitter system. These are:
 
 It's recommended to use this cheat when using the **Extended modifications** script and when using internal resolutions higher than the base one.
 
-----
 ![ac5_02_pnach_04](https://github.com/user-attachments/assets/a30988d1-f6ad-4ce7-838a-27bdfbbba73e)
 
 _If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. They will also become slightly more visible._
@@ -106,9 +105,9 @@ I recommend to use it along the **EXTENDED MODIFICATIONS** script.
 
 Not recommended activating it since it cause a lot of visual clutter when there are many targets close to each other.
 
-----
-
 ![ac5_02_pnach_08](https://github.com/user-attachments/assets/653e999d-f75b-4b41-9db7-b7b4266eb0c4)
+
+_The screenshot above was taken using the "Extended modifications" script and the "Increase display range of the IFF/target box" cheat enabled._
 
 ----
 
