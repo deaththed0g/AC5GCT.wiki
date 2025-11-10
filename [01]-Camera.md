@@ -1,5 +1,3 @@
-# [CAMERA]
-
 ## Hangar
 
 ### Activation
