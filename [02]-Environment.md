@@ -65,12 +65,12 @@ When activated, the following emitters will be modified to increase the amount o
 
 ### Issues
 
-Be careful when activating this script. The game was not designed to have too many particles spawning at the same time so having many smoke trails and explosions effects rendered can noticeably drop the game's framerate and **even cause emulation crashes**. The chances of slowdowns and game crashes will greatly increase if the **Extended modifications** script is also active.
-
-Some case where game crashes are highly likely to happen:
-
-  - Shooting multiple air targets down with multi-lock SpWs.
-
 - If there are many missiles launched at the same time, the smoke trail particles can glitch out and generate zig-zag patterns. This can be noticeable if the **NPC attack behavior modifier** and **Wingman attack modifier** scripts are also active.
+
+- Be careful when activating this script. The game was not designed to have too many particles spawning at the same time so having many smoke trails and explosions effects rendered can noticeably drop the game's framerate and **even cause emulation crashes**. The chances of slowdowns and game crashes will greatly increase if the **Extended modifications** script is also active. Some case where game crashes are highly likely to happen:
+
+  - Shooting multiple air targets down/destroying multiple ground targets with multi-lock/large area-of-damage SpWs: 
+   
+    A potential game crash situation is during the second phase of M27: "The Unsung War". The SOLG will fall towards Oured generating particles that make up the explosion (including the debris) effect as it breaks down into pieces. If you decide to shoot multiple pieces of the SOLG at the same time the number of explosions (and by extension, particles) that will be generated will be so high that it will slow down the game to a crawl then lead to a game crash.
 
 ****
