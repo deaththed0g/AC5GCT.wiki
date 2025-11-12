@@ -77,7 +77,7 @@ Will apply some modifications to the game's particle emitter system. These are:
 - The removal of the distortion effect that appears when the Scin/Hrimfaxi's burst missile detonates.
 - The movement of the clouds in a stage will be completely stopped.
 
-It's recommended to use this cheat when using the **Extended modifications** script and when using internal resolutions higher than the base one.
+These cheats are meant to be used with the **Extended modifications** script and when using internal resolutions higher than the base one.
 
 ![ac5_02_pnach_04](https://github.com/user-attachments/assets/a30988d1-f6ad-4ce7-838a-27bdfbbba73e)
 
@@ -113,7 +113,7 @@ _The screenshot above was taken using the "Extended modifications" script and th
 
 ### Wingman engagement modifier
 
-The engagement range of your wingmen will be increased letting them engage targets that are even further from your position. Best used with the **WINGMAN ATTACK MODIFIER** script enabled.
+The engagement range of your wingmen will be increased letting them engage targets that are even further from your position. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
 
 ### Target highlighting in COCKPIT/HUD view fix
 
