@@ -282,4 +282,6 @@ This script requires the **Gameplay** script to be active before using. Once it'
 
   While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
 
+- This script will be disabled if the **GAMEPLAY** one is also disabled.
+
 ****
