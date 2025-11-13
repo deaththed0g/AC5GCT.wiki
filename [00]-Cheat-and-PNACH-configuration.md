@@ -117,7 +117,9 @@ _The screenshot above was taken using the "Extended modifications" script and th
 
 ### Wingman engagement modifier
 
-The engagement range of your wingmen will be increased letting them engage targets that are even further from your position. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
+The engagement range of your wingmen will be increased letting them engage targets that are even further from your position when using the **ATTACK** and **DISPERSE** commands. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
+
+One potential issue that you might encounter after enabling this cheat is that your wingmen will exit the engagement area and even the map while in pursuit of an enemy aircraft (an example of this is them trying to shoot down the C-130s in the "White Bird (Part I)" mission). If this is the case, just switch to the **COVER** command so they can return to the area.
 
 ### Target highlighting in COCKPIT/HUD view fix
 
