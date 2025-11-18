@@ -336,3 +336,4 @@ Here's the stage/mission list and their IDs:
 
 - [6] These missions can't be entered due to incorrect and/or missing mission logic data so they will be skipped if selected. Whatever they are they take place on Kirwin Island AFB.
 
+- The **Type the mission's ID** value will default to 1 if you select an inaccessible stage.
