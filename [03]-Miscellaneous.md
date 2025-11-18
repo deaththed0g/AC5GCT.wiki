@@ -219,7 +219,9 @@ Once you have done your changes, restart the mission so they can take effect.
 
 ## Wingman attack behavior modifier
 
-Your wingmen will have their attack stats increased so they can fire more often. Coupled with the **[AC5GCT] Wingman engagement modifier** cheat they will be able to target enemies that are far from your position, effectively making them way more efficient at their job.
+Your wingmen will have their attack stats increased so they can fire more often. Coupled with the **[AC5GCT] Wingman engagement modifier** cheat they will be even able to target enemies that are far from your position.
+
+Their behavior is still bound to the original programming so they will launch one missile towards their target then move to the next one until all targets are destroyed and suddenly stop attacking if there are few enemies remaining or some event gets triggered, in which they'll pause their engagement but will resume it as soon said event is over.
 
 ### Activation
 
@@ -229,7 +231,7 @@ At any point in the game click on the **Wingman attack behavior modifier** scrip
 
 ## NPC attack behavior modifier
 
-Both allied and enemy NPCs will have their attack stats increased so they can attack more often (if they are programmed to attack in the first place, as some NPCs are not).
+Both allied and enemy NPCs will have their attack stats increased so they can engage enemy units more often (if they are programmed to attack in the first place, as some of them are not).
 
 ### Activation
 
@@ -323,6 +325,8 @@ Here's the stage/mission list and their IDs:
 |91|M19: Final Option (unused)
 
 ### Notes
+
+- **You will not be able to enter 'Operation Katina' missions with your wingmen!.**
 
 - [1]/[2]/[3] Unused? Even if you sortie with a carrier-capable aircraft you'll still land on the captured airbase after the mission.
 
