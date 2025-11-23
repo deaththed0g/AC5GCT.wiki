@@ -235,7 +235,7 @@ The game and Cheat Engine will freeze and/or stutter for a few seconds while the
 
 - Their behavior is still bound to the original programming so they will launch one missile towards their target then move to the next one until all targets are destroyed and suddenly stop attacking if there are few enemies remaining or some event gets triggered, in which they'll pause their engagement but will be resumed it as soon said event is over.
 
-- Increased fire rate means that they will become overpowered to the point that can destroy "boss" units (such as the Scin/Hrim-faxi submarines) in seconds.
+- Increased fire rate means that they will become overpowered to the point that will be able can destroy "boss" units (such as the Scin/Hrim-faxi submarines) in seconds.
 
 ****
 
