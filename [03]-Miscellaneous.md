@@ -207,6 +207,8 @@ Once you have done your changes, restart the mission so they can take effect.
 
 ### Notes
 
+- Changing the **SpW slot ID** value to one that is out of range will cause the game to create graphics glitches when attempting to lanuch/drop the SpW. **Some of these glitches can cause game crashes!.**
+
 - If there are way too many rounds fired or missiles launched the game will prevent the Player (or NPCs) from firing until the released rounds/missiles are unloaded from the game's memory. This might be a measure to prevent a memory overflow which might lead to a game crash.
 
 - If you are trying to do some funny stuff like making the A-10 fire four TLS at the same time because it has four hardpoints for its SpWs then unfortunately you won't be able to so due to the way the SpWs and the action of firing them are programmed.
