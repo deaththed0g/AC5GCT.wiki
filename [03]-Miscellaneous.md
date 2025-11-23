@@ -25,9 +25,9 @@ D-PAD DOWN | Set rotation to -45°
 
 ### Notes
 
-- While on this mode, the HUD will stop updating and will display the last values before the script was activated and until deactivation. The radar however will keep track of the objects around the spot where you activated the script.
+- While on this mode, the HUD will stop updating and will display the last values before the script was activated and until deactivation. The radar however will keep movement track of the objects around the spot where you activated the script.
 
-- _You are not fully invincible._ Some special attacks (such as the Scin/Hrimfaxi's burst missile) can still damage/shoot you down. If you have special codes that give your aircraft full immunity, use them!
+- _You are not fully invincible._ Some special attacks (such as the Scin/Hrimfaxi's burst missile) can still damage you. If you have special cheats that give your aircraft full immunity, use them!
 
 - You can still run out of time or fail the mission due to exiting the engagement area.
 
@@ -207,13 +207,13 @@ Once you have done your changes, restart the mission so they can take effect.
 
 ### Notes
 
-- If there are way too many rounds fired or missiles launched the game will prevent the Player (or NPCs) from firing until the released rounds/missiles are unloaded from the game's memory. This might be some sort of measure to prevent a memory overflow which might lead to a game crash.
+- If there are way too many rounds fired or missiles launched the game will prevent the Player (or NPCs) from firing until the released rounds/missiles are unloaded from the game's memory. This might be a measure to prevent a memory overflow which might lead to a game crash.
 
 - If you are trying to do some funny stuff like making the A-10 fire four TLS at the same time because it has four hardpoints for its SpWs then unfortunately you won't be able to so due to the way the SpWs and the action of firing them are programmed.
 
 - [*] **The wingman won't use those SpWs if set to.** They'll just launch standard missiles instead. The reason for this is still unknown.
 
-- Changing the SpW of your aircraft will cause its model to become a red square(?) to appear in its place when firing/launching.
+- Changing the SpW of your aircraft will cause its 3D model to become a "red square" to appear in its place when firing/launching.
 
 ****
 
@@ -221,11 +221,20 @@ Once you have done your changes, restart the mission so they can take effect.
 
 Your wingmen will have their attack stats increased so they can fire more often. Coupled with the **[AC5GCT] Wingman engagement modifier** cheat they will be even able to target enemies that are far from your position.
 
-Their behavior is still bound to the original programming so they will launch one missile towards their target then move to the next one until all targets are destroyed and suddenly stop attacking if there are few enemies remaining or some event gets triggered, in which they'll pause their engagement but will resume it as soon said event is over.
+This script will also and increase their minimum flight altitude limit to avoid the "low-pass" flying behavior, where some wingmen will break off formation and fly near the ground level while doing nothing, even if there are enemies near them. The reason for this is still unknown.
+An example of such behavior is Edge flying at very low altitude around the center of the map in the first phase of M20: "Ancient Walls" mission.
 
 ### Activation
 
 At any point in the game click on the **Wingman attack behavior modifier** script. While active it will check if you are in a mission and if true, then it will apply the modifications.
+
+The game and Cheat Engine will freeze and/or stutter for a few seconds while the modifications are being applied.
+
+### Notes
+
+- Their behavior is still bound to the original programming so they will launch one missile towards their target then move to the next one until all targets are destroyed and suddenly stop attacking if there are few enemies remaining or some event gets triggered, in which they'll pause their engagement but will be resumed it as soon said event is over.
+
+- Increased fire rate means that they will become overpowered to the point that can destroy "boss" units (such as the Scin/Hrim-faxi submarines) in seconds.
 
 ****
 
@@ -237,13 +246,15 @@ Both allied and enemy NPCs will have their attack stats increased so they can en
 
 At any point in the game click on the **NPC attack behavior modifier** script. While active it will check if you are in a mission and if true, then it will apply the modifications.
 
+The game and Cheat Engine will freeze and/or stutter for a few seconds while the modifications are being applied.
+
 ## Select mission
 
 Lets you/play enter any stage/mission.
 
 ### Activation
 
-Click on the **Select mission** script. It can be activated at any point in the game but it will only take effect once you enter a mission. When activated, a memory record will be created and attached to the script named **Type the mission's ID**. Click on the non-alphanumeric value to change it to the value of your choice then enter the mission in the mode of your choice (**CAMPAIGN/FREE FLIGHT**)
+Click on the **Select mission** script. It can be activated at any point in the game but it will only take effect once you enter a mission. When activated, a memory record will be created and attached to the script named **Type the mission's ID**. Click on the numeric value to change it to the value of your choice then enter the mission in the mode of your choice (**CAMPAIGN/FREE FLIGHT**)
 
 Here's the stage/mission list and their IDs:
 
@@ -322,18 +333,22 @@ Here's the stage/mission list and their IDs:
 |71 to 85|Tutorial levels [4]
 |86|M10: Blind Spot (Holiday 2004 Demo Disc) [5]
 |87 to 90|Unaccessible stages [6]
-|91|M19: Final Option (unused)
+|91|M19: Final Option (unused) [7]
 
 ### Notes
 
-- **You will not be able to enter 'Operation Katina' missions with your wingmen!.**
+- **You will not be able to enter 'Operation Katina' missions with your wingmen!.** These missions were designed to be played solo.
 
-- [1]/[2]/[3] Unused? Even if you sortie with a carrier-capable aircraft you'll still land on the captured airbase after the mission.
+- The **Type the mission's ID** value will default to 1 if you select an inaccessible stage or put an out-of-range value.
+
+- Operation Katina missions, pre-rendered cutscenes and take-off/landing sequences will send you to the result screen after being completed.
+
+- [1]/[2]/[3] These missions seem to be unused as the game automatically skips them. Even sorting with a carrier-capable aircraft you will still be forced to land on the air base after the end of the mission.
 
 - [4] Tutorial stages can't be entered in FREE FLIGHT mode. Looking for a solution at the moment.
 
 - [5] This demo version of "BLIND SPOT" can't be completed due missing clear/failure condition triggers.
 
-- [6] These missions can't be entered due to incorrect and/or missing mission logic data so they will be skipped if selected. Whatever they are they take place on Kirwin Island AFB.
+- [6] These missions can't be entered due to incorrect and/or missing mission logic data so they will be skipped if selected. Whatever they are they seem to take place on Kirwin Island AFB.
 
-- The **Type the mission's ID** value will default to 1 if you select an inaccessible stage.
+- [7] Seems to be a test stage for some unused AWACS Thunderhead's voice lines, more specifically announcing the name of the aircraft you shot down. 
