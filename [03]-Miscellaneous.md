@@ -86,7 +86,6 @@ The amount of missiles you (and your wingmen) start the mission with.
 The amount of SpW ammo you (and your wingmen) start the mission with.
 
 ### SpW slot ID
-
 Displays the numeric ID of the SpW assigned to your current (and the wingmen's) aircraft.
 
 ### GUN parameters
@@ -207,7 +206,7 @@ Once you have done your changes, restart the mission so they can take effect.
 
 ### Notes
 
-- Changing the **SpW slot ID** value to one that is out of range will cause the game to create graphics glitches when attempting to lanuch/drop the SpW. **Some of these glitches can cause game crashes!.**
+- Changing the **SpW slot ID** value to one that is out of range will cause the game to create graphics glitches when attempting to launch/drop the SpW. **Some of these glitches can cause game crashes!.**
 
 - If there are way too many rounds fired or missiles launched the game will prevent the Player (or NPCs) from firing until the released rounds/missiles are unloaded from the game's memory. This might be a measure to prevent a memory overflow which might lead to a game crash.
 
