@@ -1,6 +1,6 @@
 ## Minimal modifications
 
-If you don't want to modify the environment settings of a stage beyond some basic settings you can enable the following cheats from the PNACH file provided:
+If you want to play the game or take screenshots with minimal graphic alterations you can enable these cheats only:
 
 - [AC5GCT] Force maximum LoD for NPC objects during a mission
 
@@ -8,15 +8,13 @@ If you don't want to modify the environment settings of a stage beyond some basi
 
 - [AC5GCT] Disable blur effects
 
-This is ideal if you want to take screenshots at very high resolutions without many graphic changes.
-
 ****
 
 ## Extended modifications
 
 ### Activation
 
-Click on the **Extended modifications** script to enable it. The script can be activated at any moment in the game but it's preferable it is activate _before_ starting a mission, due to some environment parameters that need to be modified before the game loads and renders a stage.
+Click on the **Extended modifications** script to enable it. The script can be activated at any moment in the game but it's preferable it is activate _before_ starting a mission, due to some graphic effects that need to be modified before the mission starts. The game and Cheat Engine will freeze and/or stutter for a few seconds while the modifications are being applied.
 
 When activated, the script will apply the following modifications to the current stage to change its look. The following modifications will be made:
 
@@ -24,7 +22,7 @@ When activated, the script will apply the following modifications to the current
 
 - Stage lightning
 
-- Amount of clouds
+- Amount of clouds and sunbeams 
 
 - Foliage rendering distance
 
