@@ -4,6 +4,8 @@
 
 While inside a hangar activate the camera by clicking on the **Hangar** script under the **[CAMERA]** section. Both the game and Cheat Engine (CE) will freeze for a few seconds. If the script activation was successful, the HUD covering the screen will disappear and the camera will stop moving around the aircraft. If you activated the script while using the **DISPLAY** mode enabled the HUD will also disappear then be able to move the camera.
 
+If you are in ISAF's hangar and started a new playthrough (no save game loaded, meaning you'll start the mission without being able to select an aircraft) you can enable the script while you are being briefed on the operation.
+
 On activation, the script will create the following entries on CE's GUI under the **[CAMERA] HANGAR FREECAM** header:
 
 ```
