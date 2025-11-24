@@ -2,7 +2,7 @@
 
 ### Activation
 
-While inside a hangar (selecting a plane) activate the camera by clicking on the **Hangar** script. Both the game and Cheat Engine (CE) will freeze for a few seconds. If the script activation was successful, the HUD covering the screen will disappear and the camera will stop moving around the aircraft. If you activated the script while using the **DISPLAY** mode enabled the HUD will also disappear then be able to move the camera.
+While inside a hangar activate the camera by clicking on the **Hangar** script under the **[CAMERA]** section. Both the game and Cheat Engine (CE) will freeze for a few seconds. If the script activation was successful, the HUD covering the screen will disappear and the camera will stop moving around the aircraft. If you activated the script while using the **DISPLAY** mode enabled the HUD will also disappear then be able to move the camera.
 
 On activation, the script will create the following entries on CE's GUI under the **[CAMERA] HANGAR FREECAM** header:
 
@@ -89,7 +89,7 @@ If enabled will display a duplicate of the aircraft below its position and under
 
 **Notes:**
 
-- Can cause further FPS drops if there are multiple aircraft in the hangar and the **[[AC5GCT] Force maximum LoD for hangar planes]** cheat is also active.
+- Can cause severe FPS drops if there are multiple aircraft in the hangar. The drops will worsen if the **[AC5GCT] Force maximum LoD for hangar planes** cheat is also active.
 
 #### Aircraft orientation
 
@@ -101,7 +101,9 @@ Editing this value will rotate the aircraft on its yaw axis. Positive values wil
 
 ### Activation
 
-While in a mission, click on the **Gameplay** script to activate the free camera mode. The game and CE will pause for a few moments. If the activation was successful, the game will resume in a paused state and the HUD elements will be made invisible. You can also activate the script while the game or emulator is paused.
+While in a mission, click on the **Gameplay** script under the **[CAMERA]** section to activate the free camera mode. The game and CE will pause for a few moments. If the activation was successful, the game will resume in a paused state and the HUD elements will be made invisible. 
+
+**You can also activate the script while the game or emulator is paused.**
 
 On activation, the script will create the following entries on CE's GUI under the **[CAMERA] GAMEPLAY FREECAM** header. The script controls and memory records created will depend of the camera view selected at the moment of activation.
 
@@ -230,7 +232,7 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 - When using the "entity viewer" mode, cycling between entities will sometimes make the camera focus into "empty space" or be placed under the ground. If this is the case, keep holding the number keys 1/2 to skip them.
 
-  The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned.
+  The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned. These also can be leftover from entities from previous missions whose coordinates linger in PS2's RAM memory until they are flushed to make space for new data allocation.
 
 - Due to the size of some entities the camera might clip inside them. Zoom the camera out to get a better view.
 
@@ -242,7 +244,7 @@ Lets you adjust the distance between the camera and your aircraft.
 
 ### Activation
 
-While in a sortie/mission, click on the **Adjust third-person camera distance** script to activate it.
+While in a mission, click on the **Adjust third-person camera distance** script to activate it.
 
 ### How to use
 
@@ -254,9 +256,9 @@ While in a sortie/mission, click on the **Adjust third-person camera distance** 
 
 ### Notes
 
-- The minimum distance possible that the camera can be set to is the default distance between the Player's aircraft and the camera.
+- The default camera position value will be also the minimum distance adjustable possible.
 
-- The script will keep working even if you switch to COCKPIT/HUD camera view. This doesn't mean that the position of the camera in these views will be changed but once you switch to the third-person view one the camera position will be updated with the current value.
+- The script will keep working even if you switch to COCKPIT/HUD camera view. This doesn't mean that the position of the camera in these views will be changed but once you switch to the third-person view one the camera's position will be adjusted with the updated value.
 
 ****
 
@@ -278,10 +280,10 @@ This script requires the **Gameplay** script to be active before using. Once it'
 
 ### Notes
 
-- **This function is very unstable and can potentially lead to game and emulator crashes!.** When distorting the camera towards a "pincushion" effect the performance will drop as more objects are rendered in the scene to the point of making the game/emulator crash . The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
+- **This function is very unstable and can potentially lead to game and emulator crashes!.** When distorting the camera towards a "pincushion" effect the performance will drop as more objects are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
 
   While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
 
-- This script will be disabled if the **GAMEPLAY** one is also disabled.
+- This script will be automatically disabled if the **GAMEPLAY** one is also disabled.
 
-****
+----
