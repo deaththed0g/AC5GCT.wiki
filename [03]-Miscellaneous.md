@@ -352,4 +352,6 @@ Here's the stage/mission list and their IDs:
 
 - [6] These missions can't be entered due to incorrect and/or missing mission logic data so they will be skipped if selected. Whatever they are they seem to take place on Kirwin Island AFB.
 
-- [7] Seems to be a test stage for some unused AWACS Thunderhead's voice lines, more specifically announcing the name of the aircraft you shot down. 
+- [7] Seems to be a test stage for some unused AWACS Thunderhead's voice lines, more specifically announcing the name of the aircraft you shot down.
+
+----
