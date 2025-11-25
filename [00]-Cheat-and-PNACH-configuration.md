@@ -2,7 +2,7 @@ This page will cover how to enable PCSX2's cheat function and how to add the PNA
 
 **Ace Combat 5: The Unsung War - General cheat table** requires a cheat to disable part of the camera's code when activating the **Gameplay** freecam script.
 
-Besides this needed cheat, the PNACH file includes other cheats that will modify some gameplay and graphic-related aspects and are entirely optional.
+Besides this needed cheat, the PNACH file includes other cheats that will modify some gameplay and graphic-related aspects and are entirely optional but heavily recommended to enable.
 
 ## Enabling the cheat function in PCSX2
 
