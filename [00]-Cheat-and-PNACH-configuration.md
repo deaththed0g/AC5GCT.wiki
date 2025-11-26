@@ -89,7 +89,7 @@ These cheats are meant to be used with the **Extended modifications** script and
 
 ![ac5_02_pnach_04](https://github.com/user-attachments/assets/a30988d1-f6ad-4ce7-838a-27bdfbbba73e)
 
-_If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. They will also become slightly more visible._
+_If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. They will also shine a bit more._
 
 ![ac5_02_pnach_05](https://github.com/user-attachments/assets/dcb9eba9-899e-41d6-8380-01b3f61f3898)
 
