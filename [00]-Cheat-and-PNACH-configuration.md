@@ -42,6 +42,8 @@ Click on the **ENABLE CHEATS** checkbox if the cheats on the list appear "greyed
 
 To disable a cheat, click on the same checkbox to remove the tick then fully stop the game's emulation by going to the emulator's menu bar then selecting **SYSTEM** -> **SHUT DOWN** then start the game again.
 
+It's possible to enable cheats while the game is running but you will not be able to disable them until you stop the emulation, so please activate them _before_ starting the game.
+
 ## Cheat list
 
 ### **GAMEPLAY** script camera codes
@@ -64,9 +66,13 @@ Will force the game to display the high-poly 3D models for all planes while in t
 
 Will force the game to display the highest level of detail for all entities in the current mission. This will prevent their 3D models from switching to their low-poly versions when the camera is far away from them (avoiding things like "dorito" planes). The cheat will also increase the visibility range of of these entities allowing you see them from far away, especially when the **EXTENDED MODIFICATIONS** script is enabled.
 
+This cheat can potentially cause FPS drops.
+
 ### Force maximum terrain geometry/texture LoD
 
 Will force the highest level of detail available for terrain geometry as well force the highest level of quality of the textures used for it. This will also apply to objects that are separate objects from the terrain and serve as decoration (such as buildings, bridges, etc).
+
+This cheat can potentially cause FPS drops.
 
 ### Misc VFX modifications
 
@@ -105,7 +111,7 @@ I recommend to use it along the **EXTENDED MODIFICATIONS** script.
 
 ### Always display IFF and distance to target
 
-Not recommended activating it since it cause a lot of visual clutter when there are many targets close to each other.
+Can cause a lot of visual clutter if there are many targets close to each other.
 
 ----
 
@@ -117,9 +123,7 @@ _The screenshot above was taken using the "Extended modifications" script and th
 
 ### Wingman engagement modifier
 
-The engagement range of your wingmen will be increased letting them engage targets that are even further from your position when using the **ATTACK** and **DISPERSE** commands. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
-
-One potential issue that you might encounter after enabling this cheat is that your wingmen will exit the engagement area and even the map while in pursuit of an enemy aircraft (an example of this is them trying to shoot down the C-130s in the "White Bird (Part I)" mission). If this is the case, just switch to the **COVER** command so they can return to the area.
+The engagement range of your wingmen will be increased letting them engage targets that are even further from your position when using the **ATTACK** and **DISPERSE** commands while their "threat detection" range will be also increased when using the *COVER** command. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
 
 ### Target highlighting in COCKPIT/HUD view fix
 
@@ -128,3 +132,5 @@ Will fix an issue(?) where holding the **THROTTLE** button and highlight a targe
 ### Skip startup splash screens
 
 Will jump to the game's title screen after reading the memory card.
+
+----
