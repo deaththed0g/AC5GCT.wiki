@@ -234,7 +234,7 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 - When using the "entity viewer" mode, cycling between entities will sometimes make the camera focus into "empty space" or be placed under the ground. If this is the case, keep holding the number keys 1/2 to skip them.
 
-  The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned. These also can be leftover from entities from previous missions whose coordinates linger in PS2's RAM memory until they are flushed to make space for new data allocation.
+  The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned. These also can be leftovers from entities from previous missions whose coordinates linger in PS2's RAM memory until they are flushed to make space for new data allocation.
 
 - Due to the size of some entities the camera might clip inside them. Zoom the camera out to get a better view.
 
@@ -285,6 +285,8 @@ This script requires the **Gameplay** script to be active before using. Once it'
 - **This function is very unstable and can potentially lead to game and emulator crashes!.** When distorting the camera towards a "pincushion" effect the performance will drop as more objects are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
 
   While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
+
+- The dynamic shadow cast on the plane will be removed when using the "entity viewer" mode. The reason for this is that the shadow will graphically glitch when modifying the camera's "distortion". It will be restored as soon this script or the **Gameplay** one are disabled.
 
 - This script will be automatically disabled if the **GAMEPLAY** one is also disabled.
 
