@@ -70,30 +70,29 @@ Will force the game to display the high-poly 3D models for all planes while in t
 
 Will force the game to display the highest level of detail for all entities in the current mission. This will prevent their 3D models from switching to their low-poly versions when the camera is far away from them (avoiding things like "dorito" planes). The cheat will also increase the visibility range of of these entities allowing you see them from far away, especially when the **EXTENDED MODIFICATIONS** script is enabled.
 
-This cheat can potentially cause FPS drops.
+**This cheat can potentially cause FPS drops.**
 
 ### Force maximum terrain geometry/texture LoD
 
 Will force the highest level of detail available for terrain geometry as well force the highest level of quality of the textures used for it. This will also apply to objects that are separate objects from the terrain and serve as decoration (such as buildings, bridges, etc).
 
-This cheat can potentially cause FPS drops.
+**This cheat can potentially cause FPS drops.**
 
 ### Misc VFX modifications
 
-Will apply some modifications to the game's particle emitter system. These are:
+Will apply some modifications to the game's particle emitter system. These cheats are meant to be used with the **Extended modifications** and **Particle emitter modifier** scripts as well when taking screenshot while using internal resolutions higher than the game's default one.
+
+The following changes will be made:
 
 - How godrays/sunbeams are rendered.
 - The position of fire trail that spawns behind an aircraft after getting shoot down.
 - The removal of the distortion effect that appears when the Scin/Hrimfaxi's burst missile detonates.
 - The movement of the clouds in a stage will be completely stopped.
-
-These cheats are meant to be used with the **Extended modifications** script and when using internal resolutions higher than the base one.
-
 ----
 
 ![ac5_02_pnach_04](https://github.com/user-attachments/assets/a30988d1-f6ad-4ce7-838a-27bdfbbba73e)
 
-_If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. They will also shine a bit more._
+_If the cheat is enabled the godrays will be still visible instead of fading out when facing the Sun. Their brightness will also slightly increase._
 
 ![ac5_02_pnach_05](https://github.com/user-attachments/assets/dcb9eba9-899e-41d6-8380-01b3f61f3898)
 
@@ -127,14 +126,14 @@ _The screenshot above was taken using the "Extended modifications" script and th
 
 ### Wingman engagement modifier
 
-The engagement range of your wingmen will be increased letting them engage targets that are even further from your position when using the **ATTACK** and **DISPERSE** commands while their "threat detection" range will be also increased when using the *COVER** command. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
+The engagement range of your wingmen will be increased letting them target enemies that are even further from your position when using the **ATTACK** and **DISPERSE** commands, while their "threat detection" range will be also increased when using the **COVER** command. Best used with the **WINGMAN ATTACK BEHAVIOR MODIFIER** script enabled.
 
 ### Target highlighting in COCKPIT/HUD view fix
 
-Will fix an issue(?) where holding the **THROTTLE** button and highlight a target at the same time will cause the camera's yaw axis to lock at 45° instead of 180° when using the **COCKPIT** camera view.
+Will fix an issue(?) where holding the **THROTTLE** button and highlighting a target at the same time will cause the camera's yaw axis rotation to lock at 45° instead of 180° when using the **COCKPIT** camera view. Has no effect on other camera view types.
 
 ### Skip startup splash screens
 
-Will jump to the game's title screen after reading the memory card.
+The game will skip to the game's title screen after accessing the memory card.
 
 ----
