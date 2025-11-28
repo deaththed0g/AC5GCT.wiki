@@ -2,9 +2,9 @@
 
 ### Activation
 
-While inside a hangar activate the camera by clicking on the **Hangar** script under the **[CAMERA]** section. Both the game and Cheat Engine (CE) will freeze for a few seconds. If the script activation was successful, the HUD covering the screen will disappear and the camera will stop moving around the aircraft. If you activated the script while using the **DISPLAY** mode enabled the HUD will also disappear then be able to move the camera.
+While inside a hangar activate the camera by clicking on the **Hangar** script under the **[CAMERA]** section. Both the game and Cheat Engine (CE) will freeze for a few seconds. If the script activation was successful, the HUD covering the screen will disappear and the camera will stop moving. If you activated the script while using the **DISPLAY** mode enabled the HUD will also disappear then be able to move the camera.
 
-If you are in ISAF's hangar and started a new playthrough (no save game loaded, meaning you'll start the mission without being able to select an aircraft) you can enable the script while you are being briefed on the operation.
+If you are in the ISAF's hangar and started a new playthrough (no save game loaded, meaning you'll begin from the beginning without being able to select an aircraft) you can enable the script while you are being briefed on the operation.
 
 On activation, the script will create the following entries on CE's GUI under the **[CAMERA] HANGAR FREECAM** header:
 
@@ -74,15 +74,15 @@ Displays the current X/Z/Y coordinates and pitch/yaw/roll values of the camera. 
 
 #### Player aircraft position
 
-The position of your aircraft in the hangar. Unfortunately, movement is limited to a single axis (left/right movement). Your position also acts as an anchor point for the position of your wingman. Positive values will move the aircraft to the right while negative ones will move it to the left instead.
+The position of your aircraft in the hangar. Unfortunately, movement is limited to a single axis (left/right movement). Your position also acts as an anchor point for the position of your wingman. Assuming the yaw axis rotation value of the camera is equal to 0, positive values will move the aircraft to the right while negative ones will move it to the left instead.
 
 #### Wingmen aircraft position
 
-The position of your aircraft in the hangar. Movement is also limited to a single axis and **their position is relative to yours.** Positive values will move the aircraft to the right while negative ones will move it to the left instead.
+The position of your aircraft in the hangar. Movement is also limited to a single axis and **their position is relative to yours.** Assuming the yaw axis rotation value of the camera is equal to 0, positive values will move the aircraft to the right while negative ones will move it to the left instead.
 
 #### Aircraft reflection flag
 
-If enabled will display a duplicate of the aircraft below its position and under the hangar's ground simulating that effect.
+If enabled the game will display a duplicate of the aircraft below its position and under the hangar's ground simulating said effect.
 
 |**VALUE**|**EFFECT**
 |-|---------------
@@ -103,9 +103,7 @@ Editing this value will rotate the aircraft on its yaw axis. Positive values wil
 
 ### Activation
 
-While in a mission, click on the **Gameplay** script under the **[CAMERA]** section to activate the free camera mode. The game and CE will pause for a few moments. If the activation was successful, the game will resume in a paused state and the HUD elements will be made invisible. 
-
-**You can also activate the script while the game or emulator is paused.**
+While in a mission click on the **Gameplay** script under the **[CAMERA]** section to activate the free camera mode. The game and CE will pause for a few moments. If the activation was successful the HUD elements will be made invisible and you will be able to move the camera around.
 
 On activation, the script will create the following entries on CE's GUI under the **[CAMERA] GAMEPLAY FREECAM** header. The script controls and memory records created will depend of the camera view selected at the moment of activation.
 
@@ -226,7 +224,9 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 ### Notes
 
-- After disabling the script you will need to press the **START** button twice to pause.
+- This script can be also activated while the game is paused.
+
+- You'll need to press the **START** button twice to pause the game again after disabling the script. This needs to be done only once and after every time the script is disabled.
 
 - When using the third-person camera view, moving the camera way too close to your aircraft will cause it to deform. To fix this glitch just reset the camera's position or move it away from your aircraft.
 
@@ -286,7 +286,7 @@ This script requires the **Gameplay** script to be active before using. Once it'
 
   While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
 
-- The dynamic shadow cast on the plane will be removed when using the "entity viewer" mode. The reason for this is that the shadow will graphically glitch when modifying the camera's "distortion". It will be restored as soon this script or the **Gameplay** one are disabled.
+- The dynamic shadow cast on the plane will be removed when using the "entity viewer" mode. The reason for this is that the shadow will graphically glitch when adjusting the camera's geometric perspective. It will be restored as soon this script or the **Gameplay** one are disabled.
 
 - This script will be automatically disabled if the **GAMEPLAY** one is also disabled.
 
