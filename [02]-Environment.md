@@ -28,6 +28,8 @@ When activated, the script will apply the following modifications to the current
 
 ### Issues
 
+- Avoid using PCSX2's **Fast Forward/Turbo** function while this script is enabled and the game transitions to the loading screen when entering a mission. Some graphics effects can be only enabled while the game is loading the needed assets.
+
 - Expect FPS drops while the script is active. The game's engine was not designed to have these graphics parameters cranked up.
 
 ---
