@@ -48,6 +48,14 @@ To disable a cheat, click on the same checkbox to remove the tick then fully sto
 
 It's possible to enable cheats while the game is running but you will not be able to disable them until you stop the emulation, so please activate them _before_ starting the game.
 
+### Adding cheats on older versions of PCSX2
+
+Latest versions of this table are compatible with older builds of the emulator (versions 1.x). The steps to add the codes are the same as above, the difference is that you won't find the GUI options shown here.
+
+Instead, you'll have to edit the PNACH file, add or remove the codes you want in order to enable or disable them. Once done, you must go to the emulator's menu bar and click ON SYSTEM, click on ENABLE CHEATS then restart the game.
+
+If you are using the NO INTERLACING codes, be careful of not replacing them when adding my codes to your PNACH file.
+
 ## Cheat list
 
 ### **GAMEPLAY** script camera codes
@@ -56,9 +64,9 @@ Needed for the **GAMEPLAY** script camera in order to enable the freecam during 
 
 - **You will not be able to skip landing/take-off/refueling sequences.** Trying to skip them will pause the game instead.
 
-- You will able to pause the game after getting shoot down letting you restart or quit the mission. You can also be able to pause the game as soon the mission starts.
+- You will able to pause the game after getting shoot down letting you restart or quit the mission. You will also be able to pause the game as soon the mission starts.
 
-- When paused, the right analog stick will still react to your inputs.
+- When the game is paused, the right analog stick will still react to your inputs and move the camera around accordingly.
 
 ### Force maximum LoD for hangar planes
 
