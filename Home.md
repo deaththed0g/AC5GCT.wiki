@@ -1,5 +1,7 @@
-If this is your first time in this section and don't know how to use Cheat Engine click on [[01] Cheat Engine: basic configuration](https://github.com/deaththed0g/Ace-Combat-Zero-The-Belkan-War-CE-repository/wiki/%5B01%5D-Basic-configuration) and [[02] Cheat Engine: basic usage](https://github.com/deaththed0g/Ace-Combat-Zero-The-Belkan-War-CE-repository/wiki/%5B02%5D-Cheat-Engine:-basic-usage) pages from the [ACZ Cheat Engine repository](https://github.com/deaththed0g/Ace-Combat-Zero-The-Belkan-War-CE-repository) to get a very basic course on how to use the program.
+If this is your first time in this section and don't know how to use Cheat Engine, then please check the following articles: 
 
-One of the free camera scripts included in this table requires a PNACH cheat to be enabled in order to work so check the [[00] Cheat and PNACH configuration](https://github.com/deaththed0g/AC5GCT/wiki/%5B00%5D-Cheat-and-PNACH-configuration) page to get a quick rundown on how to add and enable cheats in PCSX2 if you don't know how.
+- [Cheat Engine: basic configuration](https://gist.github.com/deaththed0g/09edec1fc956d7d4043dee33bee8c2db)
+- [Cheat Engine: basic usage](https://gist.github.com/deaththed0g/15658ea5df617ad4389a66151ca0f7a0)
+- [PCSX2: PNACH and cheat management](https://gist.github.com/deaththed0g/a588dda1088768f443da98aaafc73ea8)
 
-If you want to know more in-depth about the program you can check Cheat Engine's [official wiki](https://wiki.cheatengine.org/index.php?title=Main_Page) and [forums](https://cheatengine.org/forum) for extra help.
+The rest of the information on this table can be found on the articles to the right of this page.
