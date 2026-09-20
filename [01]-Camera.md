@@ -264,13 +264,13 @@ While in a mission, click on the **Adjust third-person camera distance** script 
 
 ****
 
-## Adjust camera distortion
+## Camera distortion
 
-Lets you adjust the geometric perspective of the camera creating a pincushion/barrel distortion effect.
+Lets you adjust the screen projection of the camera creating a pincushion/barrel distortion effect.
 
 ### Activation
 
-This script requires the **Gameplay** script to be active before using. Once it's active just click on this one to enable it.
+Can be used as long the **Hangar** or **Gameplay** scripts are active.
 
 ### How to use
 
@@ -287,7 +287,5 @@ This script requires the **Gameplay** script to be active before using. Once it'
   While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
 
 - The dynamic shadow cast on the plane will be removed when using the "entity viewer" mode. The reason for this is that the shadow will graphically glitch when adjusting the camera's geometric perspective. It will be restored as soon this script or the **Gameplay** one are disabled.
-
-- This script will be automatically disabled if the **GAMEPLAY** one is also disabled.
 
 ----
