@@ -58,6 +58,8 @@ _The flashbang-like effect created when the burst missile detonates will also cr
 
 Disables the screen blur effect used in some stages and pre-rendered cutscenes. **Heavily recommended to enable if taking screenshots at very high resolutions!.**
 
+If you are using older versions of PCSX2 (before the 2.0 update), it is recommended that is cheat is enabled as they have inaccuracies emulating the blur effect.
+
 ### Increase display range of the IFF/target box
 
 I recommend to use it along the **EXTENDED MODIFICATIONS** script.
