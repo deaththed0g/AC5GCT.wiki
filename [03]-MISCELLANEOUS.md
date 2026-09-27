@@ -344,7 +344,7 @@ Here's the stage/mission list and their IDs:
 
 - Operation Katina missions, pre-rendered cutscenes and take-off/landing sequences will send you to the result screen after being completed.
 
-- [1]/[2]/[3] These missions seem to be unused as the game automatically skips them. Even sorting with a carrier-capable aircraft you will still be forced to land on the air base after the end of the mission.
+- [1]/[2]/[3] This mission is unused and was only created for (marketing/promotional purposes)[https://x.com/BelkanLoyalist/status/2002985051651535265].
 
 - [4] Tutorial stages can't be entered in FREE FLIGHT mode. Looking for a solution at the moment.
 
