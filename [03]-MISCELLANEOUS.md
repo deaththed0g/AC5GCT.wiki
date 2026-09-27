@@ -354,4 +354,14 @@ Here's the stage/mission list and their IDs:
 
 - [7] Seems to be a test stage for some unused AWACS Thunderhead's voice lines, more specifically announcing the name of the aircraft you shot down.
 
+## Aircraft/COLOR randomizer
+
+### Activation
+
+Click on the **Aircraft/COLOR randomizer** script to activate it, at any point in the game. The randomization process will take place before a mission starts.
+
+As long the script is active it will assign you a different aircraft and livery every time you enter the game's main campaign, Operation Katina, Tutorial or FREE FLIGHT modes. The script will also prevent assigning the same aircraft twice in a row, so you'll get one unique aircraft until you have flown with all available in the game (this will also include aircraft that you haven't unlocked yet).
+
+The script will also affect missions where you are forced to fly with a specific plane (i.e. "Final Option", "8492"), as well your wingmen's plane selection.
+
 ----
